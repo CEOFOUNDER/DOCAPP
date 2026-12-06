@@ -41,8 +41,6 @@ Do not store `OPENAI_API_KEY` in this repository. The browser calls `/api/genera
 - `app.bundle.*.b64` - encoded static application bundle
 - `functions/api/generate.js` - Cloudflare Pages Function that calls OpenAI securely
 - `.github/workflows/pages.yml` - GitHub Pages deployment workflow
-- `docs/DOCAPP_SPEC.md` - canonical app specification
-- `docs/DOCAPP_GUARDRAILS_SKILL.md` - canonical guardrails for `$docapp-guardrails`
 
 ## Guardrail command
 
@@ -52,4 +50,4 @@ Use this command style for future protected updates:
 $docapp-guardrails to update DOCAPP: [your change]
 ```
 
-The installed Codex skill reads `docs/DOCAPP_GUARDRAILS_SKILL.md` and keeps the app, Cloudflare backend, checks, README, and specification aligned.
+The installed Codex skill reads the private project documentation before updating the app.
